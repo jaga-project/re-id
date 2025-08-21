@@ -1,0 +1,37 @@
+[
+  {
+    "rider_id": "rider_7",
+    "person_scores": 0.9287,
+    "motor_scores": 0.898,
+    "score": 0.8902,
+    "rank": 1
+  },
+  {
+    "rider_id": "rider_21",
+    "person_scores": 0.8767,
+    "motor_scores": 0.8754,
+    "score": 0.8874,
+    "rank": 2
+  },
+  {
+    "rider_id": "rider_11",
+    "person_scores": 0.3896,
+    "motor_scores": 0.854,
+    "score": 0.6218,
+    "rank": 3
+  },
+  {
+    "rider_id": "rider_23",
+    "person_scores": 0.3636,
+    "motor_scores": 0.8517,
+    "score": 0.608,
+    "rank": 4
+  },
+  {
+    "rider_id": "rider_54",
+    "person_scores": 0.3407,
+    "motor_scores": 0.8433,
+    "score": 0.6035,
+    "rank": 5
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "rider_id": "rider_6",
+    "person_scores": 0.5014,
+    "motor_scores": 0.8296,
+    "score": 0.6655,
+    "rank": 1
+  },
+  {
+    "rider_id": "rider_9",
+    "person_scores": 0.4745,
+    "motor_scores": 0.813,
+    "score": 0.6437,
+    "rank": 2
+  }
+]

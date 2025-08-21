@@ -1,0 +1,92 @@
+[
+  {
+    "id": 732,
+    "person_image_url": "http://10.4.140.195:8080/uploads/images/person_1751338865980760200_3c8dd953-0bdf-4d91-96c4-571f209c5f8f.jpg",
+    "motor_image_url": "http://10.4.140.195:8080/uploads/images/motor_1751338865984909900_133e72c5-122f-4a42-89e9-f183294a93c5.jpg",
+    "camera_id": 3,
+    "timestamp": "2025-06-26T13:23:45Z",
+    "person_scores": 0.8146298214071273,
+    "motor_scores": 0.8458924847769942,
+    "final_scores": 0.8240086204180872
+  },
+  {
+    "id": 734,
+    "person_image_url": "http://10.4.140.195:8080/uploads/images/person_1751338868481179800_f9c196c3-fb88-4238-a303-11705845c3ca.jpg",
+    "motor_image_url": "http://10.4.140.195:8080/uploads/images/motor_1751338868484180600_4a25dc10-2b93-4fa9-a7db-e0aa67259bf4.jpg",
+    "camera_id": 4,
+    "timestamp": "2025-06-26T13:26:45Z",
+    "person_scores": 0.6830955991466336,
+    "motor_scores": 0.8157765106994643,
+    "final_scores": 0.7228998726124828
+  },
+  {
+    "id": 743,
+    "person_image_url": "http://10.4.140.195:8080/uploads/images/person_1751338877851939300_006f393a-ceb8-4145-a616-9a875e847a80.jpg",
+    "motor_image_url": "http://10.4.140.195:8080/uploads/images/motor_1751338877855195500_69a29b2c-e86f-4b60-bb05-80780b2a28a4.jpg",
+    "camera_id": 5,
+    "timestamp": "2025-06-26T13:36:45Z",
+    "person_scores": 0.7387479635742672,
+    "motor_scores": 0.7833748515687214,
+    "final_scores": 0.7521360299726034
+  },
+  {
+    "id": 782,
+    "person_image_url": "http://10.4.140.195:8080/uploads/images/person_1751338925100630100_e5ae7acc-871a-4aab-8e42-a552e30e76e4.jpg",
+    "motor_image_url": "http://10.4.140.195:8080/uploads/images/motor_1751338925125905100_f7e951aa-71ce-4220-b1c9-4b24e185a0c1.jpg",
+    "camera_id": 11,
+    "timestamp": "2025-06-26T13:39:45Z",
+    "person_scores": 0.5158988228208429,
+    "motor_scores": 0.8343751733331674,
+    "final_scores": 0.6114417279745401
+  },
+  {
+    "id": 747,
+    "person_image_url": "http://10.4.140.195:8080/uploads/images/person_1751338883021424400_d5cbf2ce-d584-4749-ab63-5687235768d0.jpg",
+    "motor_image_url": "http://10.4.140.195:8080/uploads/images/motor_1751338883031806500_2c76b7f1-c492-4867-bb92-d7f6a3c8e62b.jpg",
+    "camera_id": 6,
+    "timestamp": "2025-06-26T13:42:45Z",
+    "person_scores": 0.7274651524465209,
+    "motor_scores": 0.7215555910426419,
+    "final_scores": 0.7256922840253571
+  },
+  {
+    "id": 751,
+    "person_image_url": "http://10.4.140.195:8080/uploads/images/person_1751338887851399200_8355d46e-8668-406c-9eec-d099504c2ab3.jpg",
+    "motor_image_url": "http://10.4.140.195:8080/uploads/images/motor_1751338887854398900_3e82d831-ceac-4e40-b342-5940ecfd5c71.jpg",
+    "camera_id": 7,
+    "timestamp": "2025-06-26T13:45:00Z",
+    "person_scores": 0.8283319650925954,
+    "motor_scores": 0.863854310536627,
+    "final_scores": 0.8389886687258049
+  },
+  {
+    "id": 761,
+    "person_image_url": "http://10.4.140.195:8080/uploads/images/person_1751338894334491400_67f162c5-8b21-46f4-869e-58f4067f8e6b.jpg",
+    "motor_image_url": "http://10.4.140.195:8080/uploads/images/motor_1751338894336027300_83c7b334-10ed-4e43-a09f-90281653255f.jpg",
+    "camera_id": 8,
+    "timestamp": "2025-06-26T17:45:00Z",
+    "person_scores": 0.8993321560856964,
+    "motor_scores": 0.8420570125704085,
+    "final_scores": 0.88214961303111
+  },
+  {
+    "id": 785,
+    "person_image_url": "http://10.4.140.195:8080/uploads/images/person_1751338932980342800_263f81d9-87bf-4f77-8ef3-5fc102090ffe.jpg",
+    "motor_image_url": "http://10.4.140.195:8080/uploads/images/motor_1751338932982860200_82e3c824-54c7-4421-83c3-df3d9b792836.jpg",
+    "camera_id": 13,
+    "timestamp": "2025-06-26T17:58:00Z",
+    "person_scores": 0.612422120885938,
+    "motor_scores": 0.8355622447522131,
+    "final_scores": 0.6793641580458205
+  },
+  {
+    "id": 772,
+    "person_image_url": "http://10.4.140.195:8080/uploads/images/person_1751338906104251400_7b4bad23-91f4-4408-833a-3fb0e31f3912.jpg",
+    "motor_image_url": "http://10.4.140.195:8080/uploads/images/motor_1751338906109905500_b7035207-fc17-4383-9580-94b1f85a9bd9.jpg",
+    "camera_id": 9,
+    "timestamp": "2025-06-26T19:12:00Z",
+    "person_scores": 0.6040632118595637,
+    "motor_scores": 0.7740839038618836,
+    "final_scores": 0.6550694194602596
+  }
+]

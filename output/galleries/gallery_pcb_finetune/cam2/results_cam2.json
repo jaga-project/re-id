@@ -1,0 +1,100 @@
+[
+  {
+    "rider_id": "rider_435",
+    "person_scores": 0.86,
+    "motor_scores": 0.8951,
+    "score": 0.8519,
+    "rank": 1
+  },
+  {
+    "rider_id": "rider_480",
+    "person_scores": 0.8324,
+    "motor_scores": 0.8621,
+    "score": 0.8398,
+    "rank": 2
+  },
+  {
+    "rider_id": "rider_508",
+    "person_scores": 0.8002,
+    "motor_scores": 0.8565,
+    "score": 0.807,
+    "rank": 3
+  },
+  {
+    "rider_id": "rider_230",
+    "person_scores": 0.7423,
+    "motor_scores": 0.8473,
+    "score": 0.7283,
+    "rank": 4
+  },
+  {
+    "rider_id": "rider_74",
+    "person_scores": 0.4426,
+    "motor_scores": 0.8438,
+    "score": 0.6496,
+    "rank": 5
+  },
+  {
+    "rider_id": "rider_423",
+    "person_scores": 0.3658,
+    "motor_scores": 0.8377,
+    "score": 0.6304,
+    "rank": 6
+  },
+  {
+    "rider_id": "rider_421",
+    "person_scores": 0.3605,
+    "motor_scores": 0.8364,
+    "score": 0.6104,
+    "rank": 7
+  },
+  {
+    "rider_id": "rider_463",
+    "person_scores": 0.3587,
+    "motor_scores": 0.8283,
+    "score": 0.5991,
+    "rank": 8
+  },
+  {
+    "rider_id": "rider_467",
+    "person_scores": 0.3538,
+    "motor_scores": 0.824,
+    "score": 0.5761,
+    "rank": 9
+  },
+  {
+    "rider_id": "rider_286",
+    "person_scores": 0.3239,
+    "motor_scores": 0.8137,
+    "score": 0.5731,
+    "rank": 10
+  },
+  {
+    "rider_id": "rider_476",
+    "person_scores": 0.3208,
+    "motor_scores": 0.792,
+    "score": 0.57,
+    "rank": 11
+  },
+  {
+    "rider_id": "rider_186",
+    "person_scores": 0.316,
+    "motor_scores": 0.792,
+    "score": 0.5564,
+    "rank": 12
+  },
+  {
+    "rider_id": "rider_246",
+    "person_scores": 0.3104,
+    "motor_scores": 0.7347,
+    "score": 0.5512,
+    "rank": 13
+  },
+  {
+    "rider_id": "rider_192",
+    "person_scores": 0.3098,
+    "motor_scores": 0.7144,
+    "score": 0.5442,
+    "rank": 14
+  }
+]

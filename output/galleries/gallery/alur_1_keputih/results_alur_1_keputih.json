@@ -1,0 +1,23 @@
+[
+  {
+    "rider_id": "rider_1",
+    "person_scores": 0.721,
+    "motor_scores": 0.8422,
+    "score": 0.764,
+    "rank": 1
+  },
+  {
+    "rider_id": "rider_3",
+    "person_scores": 0.3751,
+    "motor_scores": 0.8338,
+    "score": 0.6087,
+    "rank": 2
+  },
+  {
+    "rider_id": "rider_2",
+    "person_scores": 0.3133,
+    "motor_scores": 0.8069,
+    "score": 0.5735,
+    "rank": 3
+  }
+]

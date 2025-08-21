@@ -1,0 +1,102 @@
+[
+  {
+    "id": 541,
+    "person_image_url": "http://10.125.145.145:8080/uploads/images/person_1751219719299481100_795d7a47-1b51-4552-accc-c8e693f26dd8.jpg",
+    "motor_image_url": "http://10.125.145.145:8080/uploads/images/motor_1751219719301495200_522d0895-f241-4715-8b1b-a301d09f6b09.jpg",
+    "camera_id": 3,
+    "timestamp": "2025-06-26T13:23:45Z",
+    "person_scores": 0.8017392285595544,
+    "motor_scores": 0.8201288032089658,
+    "final_scores": 0.8072561009543777
+  },
+  {
+    "id": 548,
+    "person_image_url": "http://10.125.145.145:8080/uploads/images/person_1751219725404361000_f45aca3b-c21f-4d70-a0ae-eccb1c386721.jpg",
+    "motor_image_url": "http://10.125.145.145:8080/uploads/images/motor_1751219725406361000_6375df20-7750-4f0d-9999-a5c4dd5bbc96.jpg",
+    "camera_id": 4,
+    "timestamp": "2025-06-26T13:26:45Z",
+    "person_scores": 0.6830955991466336,
+    "motor_scores": 0.8157765106994643,
+    "final_scores": 0.7228998726124828
+  },
+  {
+    "id": 553,
+    "person_image_url": "http://10.125.145.145:8080/uploads/images/person_1751219732462631400_85c4609b-621c-4af6-bd79-d720721e54a6.jpg",
+    "motor_image_url": "http://10.125.145.145:8080/uploads/images/motor_1751219732464626900_341ee155-de4e-47c9-a8fb-2b5274acbda9.jpg",
+    "camera_id": 5,
+    "timestamp": "2025-06-26T13:36:45Z",
+    "person_scores": 0.5915673166542301,
+    "motor_scores": 0.7437625131946355,
+    "final_scores": 0.6372258756163517
+  },
+  {
+    "id": 596,
+    "person_image_url": "http://10.125.145.145:8080/uploads/images/person_1751219775453178200_e06413c4-e295-4ad3-838d-43e7ea68d948.jpg",
+    "motor_image_url": "http://10.125.145.145:8080/uploads/images/motor_1751219775455185100_db976ad4-c7a6-41a7-9dd2-684582d1c290.jpg",
+    "camera_id": 11,
+    "timestamp": "2025-06-26T13:39:45Z",
+    "person_scores": 0.5158988228208429,
+    "motor_scores": 0.8343751733331674,
+    "final_scores": 0.6114417279745401
+  },
+  {
+    "id": 561,
+    "person_image_url": "http://10.125.145.145:8080/uploads/images/person_1751219738491684900_1732bf89-0e84-4b2f-bf68-870432264eda.jpg",
+    "motor_image_url": "http://10.125.145.145:8080/uploads/images/motor_1751219738492689300_ef08b945-007c-446c-b8e9-8cc9f9827fa3.jpg",
+    "camera_id": 6,
+    "timestamp": "2025-06-26T13:42:45Z",
+    "person_scores": 0.7274651524465209,
+    "motor_scores": 0.7215555910426419,
+    "final_scores": 0.7256922840253571
+  },
+  {
+    "id": 598,
+    "person_image_url": "http://10.125.145.145:8080/uploads/images/person_1751219780071276600_a26bd4ae-934e-4aa1-bd2c-e6c36a1bc802.jpg",
+    "motor_image_url": "http://10.125.145.145:8080/uploads/images/motor_1751219780073277100_d92a8418-1303-439e-b6ff-179f61a1a6a4.jpg",
+    "camera_id": 12,
+    "timestamp": "2025-06-26T13:42:45Z",
+    "person_scores": 0.6581781650165444,
+    "motor_scores": 0.8616183817632409,
+    "final_scores": 0.7192102300405533
+  },
+  {
+    "id": 572,
+    "person_image_url": "http://10.125.145.145:8080/uploads/images/person_1751219745506905200_1d662045-c1a6-4157-ab2f-6025cd895074.jpg",
+    "motor_image_url": "http://10.125.145.145:8080/uploads/images/motor_1751219745510410400_bd18ff1a-9233-45ca-99b6-5d1128c64946.jpg",
+    "camera_id": 7,
+    "timestamp": "2025-06-26T13:45:00Z",
+    "person_scores": 0.7336554056222696,
+    "motor_scores": 0.8252575218994771,
+    "final_scores": 0.7611360405054318
+  },
+  {
+    "id": 577,
+    "person_image_url": "http://10.125.145.145:8080/uploads/images/person_1751219750491900800_2ddfa307-5bed-457a-95b5-90cb8f24561d.jpg",
+    "motor_image_url": "http://10.125.145.145:8080/uploads/images/motor_1751219750493902500_85cc9849-b7b6-48c2-bdfe-72e124deaa4c.jpg",
+    "camera_id": 8,
+    "timestamp": "2025-06-26T17:45:00Z",
+    "person_scores": 0.8363334125439289,
+    "motor_scores": 0.8937926283803568,
+    "final_scores": 0.8535711772948573
+  },
+  {
+    "id": 599,
+    "person_image_url": "http://10.125.145.145:8080/uploads/images/person_1751219782646804800_4fb12ed5-3461-4c17-8fab-eec9fa5c5999.jpg",
+    "motor_image_url": "http://10.125.145.145:8080/uploads/images/motor_1751219782648810900_5d671728-ff37-4874-9cdc-3539fec0a6d7.jpg",
+    "camera_id": 13,
+    "timestamp": "2025-06-26T17:58:00Z",
+    "person_scores": 0.612422120885938,
+    "motor_scores": 0.8355622447522131,
+    "final_scores": 0.6793641580458205
+  },
+  {
+    "id": 586,
+    "person_image_url": "http://10.125.145.145:8080/uploads/images/person_1751219759360562600_0ead3b9b-255d-4a65-b825-b322acae54ee.jpg",
+    "motor_image_url": "http://10.125.145.145:8080/uploads/images/motor_1751219759362797000_ddd3aa97-4bfc-467a-bbfa-60d6c3164f94.jpg",
+    "camera_id": 9,
+    "timestamp": "2025-06-26T19:12:00Z",
+    "person_scores": 0.6040632118595637,
+    "motor_scores": 0.7740839038618836,
+    "final_scores": 0.6550694194602596
+  }
+]
